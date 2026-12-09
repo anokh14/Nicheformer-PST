@@ -1,0 +1,7 @@
+nicheformer_kmeans,dominant_niche,dominant_cell_type,cluster_size
+cluster_0,stroma,endothelial,96
+cluster_1,stroma,endothelial,77
+cluster_2,stroma,plasmablast,69
+cluster_3,stroma,other,108
+cluster_4,stroma,macrophage,59
+cluster_5,stroma,endothelial,91

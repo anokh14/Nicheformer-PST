@@ -1,0 +1,12 @@
+.DS_Store
+.vscode/
+.vendor/
+__pycache__/
+*/__pycache__/
+.ipynb_checkpoints/
+data/
+tmp/
+outputs/
+models/Nicheformer/model.safetensors
+models/Nicheformer/model.h5ad
+models/Nicheformer/.cache/
